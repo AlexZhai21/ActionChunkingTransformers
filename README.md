@@ -103,3 +103,21 @@ Essentially, an action chunking model can learn multiple temporal relations.
 For example: $a_t|o_t$ for one chunk, $a_t|o_{t-1}$ for another chunk, all the way to $a_t|o_{t-k + 1}$ for the kth chunk. These are DIFFERENT predictions for the SAME action ($a_t$), since action $a_t$ appears in overlapping chunks.
 In their experiments, they discovered that this ensembling affect was similar to an actual ensemble model (training multiple individual models then averaging their predictions). 
 The paper argues that these explain why action chunking improves behavioral cloning performance.
+
+## Evaluation Runs
+
+![50K evaluation random run 005](outputs/evaluation_runs/50K_EVAL_RANDOM_005_140STEPS_TEMPORAL.gif)
+
+![50K evaluation random run 007](outputs/evaluation_runs/50K_EVAL_RANDOM_007_140STEPS_TEMPORAL.gif)
+
+![50K evaluation random run 008](outputs/evaluation_runs/50K_EVAL_RANDOM_008_140STEPS_TEMPORAL.gif)
+
+![50K evaluation random run 010](outputs/evaluation_runs/50K_EVAL_RANDOM_010_140STEPS_TEMPORAL.gif)
+
+Unexpected interference:
+
+![50K evaluation random run 006 with unexpected interference](outputs/evaluation_runs/50K_EVAL_RANDOM_006_140STEPS_TEMPORAL.gif)
+
+Even with failed pickups and no recovery trajectories in the training data, the policy attempts recovery:
+
+![70K evaluation random run 001 attempting recovery after a failed pickup](outputs/evaluation_runs/70K_EVAL_RANDOM_001_140STEPS_TEMPORAL.gif)
